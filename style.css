@@ -1,0 +1,46 @@
+/* Page container */
+#pageContainer {
+    width: 80%;
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 30px;
+    text-align: center;
+    background-color: white;
+    border-radius: 10px;
+}
+
+/* Heading */
+#mainHeading {
+    margin-bottom: 20px;
+}
+
+/* Input field */
+#nameInput {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0 20px;
+    border: 1px solid #999;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Buttons */
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* Message area */
+#messageArea {
+    margin-top: 20px;
+    font-size: 17px;
+    font-weight: bold;
+}
